@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>web create mt band</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loading-container">
+    <div id="loading-text">web create mt band</div>
+    <div id="progress-container"><div id="progress-bar"></div></div>
+    <div id="loading-details"></div>
+  </div>
+
+  <input type="file" id="filePicker" accept="image/*" multiple style="display:none">
+  <video id="popupVideo" class="floating" src="https://files.catbox.moe/d16tjf.mp4" autoplay loop muted></video>
+  <audio id="bgMusic" src="https://www.soundjay.com/mechanical/sounds/keyboard-1.mp3" autoplay loop></audio>
+  <canvas id="c" class="hidden"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>

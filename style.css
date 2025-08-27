@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+  position: relative;
+  color: #444;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('https://files.catbox.moe/b4t2p2.png') no-repeat center center;
+  background-size: cover;
+  filter: blur(6px) brightness(0.6);
+  z-index: -1;
+}
+
+#loading-container {
+  position: relative;
+  text-align: center;
+  width: 80%;
+  max-width: 400px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(5px);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+#loading-text {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #eee;
+  animation: fadeIn 1.5s infinite alternate;
+}
+
+#progress-container {
+  height: 6px;
+  background: rgba(200, 200, 200, 0.3);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+#progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #888, #ccc);
+  transition: width 0.3s ease;
+}
+
+#loading-details {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #ccc;
+  min-height: 20px;
+  animation: fadeText 2s infinite alternate;
+}
+
+.hidden {
+  display: none;
+}
+
+video.floating {
+  position: absolute;
+  width: 200px;
+  height: 120px;
+  z-index: 9999;
+  pointer-events: none;
+  transform: rotate(0deg);
+}
+
+@keyframes fadeIn {
+  0% {opacity: 0.5}
+  100% {opacity: 1}
+}
+
+@keyframes fadeText {
+  0% {color: #aaa}
+  100% {color: #eee}
+}
